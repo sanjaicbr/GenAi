@@ -18,20 +18,20 @@ pip install transformers torch sentence-transformers faiss-cpu datasets gradio d
 
 ## Lab Experiments
 
-| # | Lab | File | Description |
-|---|-----|------|-------------|
-| 1 | Text Generation | `Lab1_Text_Generation/lab1.py` | Generate text using pre-trained GPT-2 |
-| 2 | Prompt Engineering | `Lab2_Prompt_Engineering/lab2.py` | Zero-shot, Few-shot & Chain-of-Thought prompting |
-| 3 | Chatbot | `Lab3_Chatbot/lab3.py` | Conversational AI using DialoGPT |
-| 4 | Summarization & QA | `Lab4_Summarization_QA/lab4.py` | Text summarization with BART & QA with DistilBERT |
-| 5 | Sentiment & Classification | `Lab5_Sentiment_Classification/lab5.py` | Sentiment analysis & zero-shot document classification |
-| 6 | RAG System | `Lab6_RAG_VectorDB/lab6.py` | Retrieval-Augmented Generation with FAISS vector DB |
-| 7 | Code Generation | `Lab7_Code_Generation/lab7.py` | AI-powered code generation & debugging assistant |
-| 8 | Image Generation | `Lab8_Image_Generation/lab8.py` | Generate images using Stable Diffusion |
-| 9 | Multimodal AI | `Lab9_Multimodal_AI/lab9.py` | Image captioning & visual QA using BLIP |
-| 10 | Fine-Tuning | `Lab10_Fine_Tuning/lab10.py` | Fine-tune DistilBERT for medical text classification |
-| 11 | Content Generation UI | `Lab11_Content_Generation_UI/lab11.py` | Gradio-based text generation & summarization app |
-| 12 | Deployment & Evaluation | `Lab12_Deployment_Evaluation/lab12.py` | Deploy summarization service with ROUGE evaluation |
+| # | Lab | Code | Output | Description |
+|---|-----|------|--------|-------------|
+| 1 | Text Generation | `lab1.py` | `output.txt` | Generate text using pre-trained GPT-2 |
+| 2 | Prompt Engineering | `lab2.py` | `output.txt` | Zero-shot, Few-shot & Chain-of-Thought prompting |
+| 3 | Chatbot | `lab3.py` | `output.txt` | Conversational AI using DialoGPT |
+| 4 | Summarization & QA | `lab4.py` | `output.txt` | Text summarization with BART & QA with DistilBERT |
+| 5 | Sentiment & Classification | `lab5.py` | `output.txt` | Sentiment analysis & zero-shot document classification |
+| 6 | RAG System | `lab6.py` | `output.txt` | Retrieval-Augmented Generation with FAISS vector DB |
+| 7 | Code Generation | `lab7.py` | `output.txt` | AI-powered code generation & debugging assistant |
+| 8 | Image Generation | `lab8.py` | `output.txt` | Generate images using Stable Diffusion |
+| 9 | Multimodal AI | `lab9.py` | `output.txt` | Image captioning & visual QA using BLIP |
+| 10 | Fine-Tuning | `lab10.py` | `output.txt` | Fine-tune DistilBERT for medical text classification |
+| 11 | Content Generation UI | `lab11.py` | `output.txt` | Gradio-based text generation & summarization app |
+| 12 | Deployment & Evaluation | `lab12.py` | `output.txt` | Deploy summarization service with ROUGE evaluation |
 
 ---
 
@@ -56,3 +56,52 @@ pip install transformers torch sentence-transformers faiss-cpu datasets gradio d
 - Models are downloaded from Hugging Face on first run (~500MB - 5GB depending on the lab)
 - Lab 3 is interactive — it expects user input via terminal
 - Lab 11 & 12 launch a local **Gradio** web interface
+
+---
+
+## Project Structure
+
+```
+Genai/
+├── README.md
+├── Lab1_Text_Generation/
+│   ├── lab1.py
+│   └── output.txt
+├── Lab2_Prompt_Engineering/
+│   ├── lab2.py
+│   └── output.txt
+├── Lab3_Chatbot/
+│   ├── lab3.py
+│   └── output.txt
+├── Lab4_Summarization_QA/
+│   ├── lab4.py
+│   └── output.txt
+├── Lab5_Sentiment_Classification/
+│   ├── lab5.py
+│   └── output.txt
+├── Lab6_RAG_VectorDB/
+│   ├── lab6.py
+│   └── output.txt
+├── Lab7_Code_Generation/
+│   ├── lab7.py
+│   └── output.txt
+├── Lab8_Image_Generation/
+│   ├── lab8.py
+│   └── output.txt
+├── Lab9_Multimodal_AI/
+│   ├── lab9.py
+│   └── output.txt
+├── Lab10_Fine_Tuning/
+│   ├── lab10.py
+│   └── output.txt
+├── Lab11_Content_Generation_UI/
+│   ├── lab11.py
+│   └── output.txt
+└── Lab12_Deployment_Evaluation/
+    ├── lab12.py
+    └── output.txt
+```
+
+## Output Files
+
+Each lab folder contains an `output.txt` file with the **expected output** when the code is executed. Use these to verify your results match the expected behavior.
